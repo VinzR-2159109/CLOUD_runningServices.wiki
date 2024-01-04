@@ -30,7 +30,7 @@ Retrieves a list of all distances for the user's running activities.
 ```cs
 [OperationContract]
 List<double> GetAllDurations(string userId);
-```cs
+```
 Retrieves a list of all durations for the user's running activities.
 
 ## 2.5 GetAllPaces<a name="getallpaces"></a>
