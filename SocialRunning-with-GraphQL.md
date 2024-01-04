@@ -10,7 +10,7 @@ Ensure that these dependencies are installed before running the server.
 pip install graphene flask graphql-server-flask pandas flask-cors
 ```
 # Data Models
-User
+## User
 
 The User class defines the GraphQL object type for representing user information.
 
